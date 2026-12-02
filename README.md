@@ -26,6 +26,16 @@ Para correr un solo spec:
 npx cypress run --browser chrome --spec cypress/e2e/login.cy.js
 ```
 
+## Integración continua
+
+El workflow [`.github/workflows/cypress.yml`](.github/workflows/cypress.yml) corre todas las pruebas en Chrome con GitHub Actions:
+
+- en cada push a `main`
+- en cada pull request hacia `main`
+- a mano, desde la pestaña **Actions** (*Run workflow*)
+
+Si una prueba falla, los screenshots quedan como artefacto `cypress-screenshots` en la ejecución durante 7 días.
+
 ## Estructura
 
 ```
