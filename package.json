@@ -1,0 +1,25 @@
+{
+  "name": "cypress-pom",
+  "version": "1.0.0",
+  "description": "Cypress E2E tests with the Page Object Model (SauceDemo)",
+  "scripts": {
+    "cy:open": "cypress open --e2e --browser chrome",
+    "cy:run": "cypress run --browser chrome",
+    "test": "cypress run --browser chrome"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LalitaLive/cypressPOM.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/LalitaLive/cypressPOM/issues"
+  },
+  "homepage": "https://github.com/LalitaLive/cypressPOM#readme",
+  "devDependencies": {
+    "cypress": "^16.5.0"
+  }
+}
